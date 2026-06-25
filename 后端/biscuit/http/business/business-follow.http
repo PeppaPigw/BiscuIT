@@ -1,0 +1,19 @@
+###
+POST http://localhost:8082/business/follow/follow/1867523605114523648
+token: {{token}}
+
+###
+GET http://localhost:8082/business/follow/count-followee
+token: {{token}}
+
+###
+GET http://localhost:8082/business/follow/count-follower
+token: {{token}}
+
+###
+DELETE http://localhost:8082/business/follow/cancel-follow/1867523605114523648
+token: {{token}}
+
+###
+GET http://localhost:8082/business/follow/followees?pageNum=1&pageSize=10
+token: {{token}}

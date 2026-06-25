@@ -1,0 +1,66 @@
+.container {
+  padding: 10px;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+.user-info {
+  flex-grow: 1;
+}
+
+.user-name-level {
+  display: flex;
+  align-items: center;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.user-level {
+  font-size: 14px;
+  color: #888;
+}
+
+.user-signature {
+  font-size: 14px;
+  color: #555;
+  margin-top: 5px;
+}
+
+.follow-btn {
+  background-color: rgb(255, 255, 255);
+  color: rgb(150, 150, 150);
+  border: none;
+  font-size: small;
+  width: 150rpx; 
+  height: 50rpx; 
+  padding: 0; 
+  border-radius: 5px;
+  display: flex;
+  justify-content: center; 
+  align-items: center; 
+  text-align: center; 
+}
+

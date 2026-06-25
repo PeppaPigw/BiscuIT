@@ -1,0 +1,23 @@
+<view class="container">
+  <view class="a-section a-rec">
+    <view class="h">
+      <view class="txt">我的发布</view>
+    </view>
+    <view class="b">
+      <view class="item" wx:for="{{postList}}" wx:for-index="index" wx:for-item="item" wx:key="{{item.id}}">
+        <view class="item-container" bind:tap="navigate" data-id="{{item.id}}">
+            <image class="img" src="{{item.pictures[0]}}" background-size="cover"></image>
+            <view class="info">
+              <text class="title">{{item.title}}</text>
+              <text class="description">{{item.detail}}</text>
+              <view class="footer">
+                <image class="seller-avatar" src="{{item.sellerAvatar}}" />
+                <text class="seller-name">{{item.sellerName}}</text>
+                <text class="price">￥{{item.price}}</text>
+              </view>
+            </view>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

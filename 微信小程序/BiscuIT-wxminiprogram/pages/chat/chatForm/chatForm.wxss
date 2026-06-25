@@ -1,0 +1,261 @@
+/* pages/index/to_news/to_news.wxss */
+
+page {
+  background-color: #f7f7f7;
+}
+
+.container {
+  display: flex;
+  flex-direction: column; /* 垂直布局 */
+  height: 100%; /* 或指定容器的高度 */
+}
+
+.scroll {
+  height: 75vh;
+}
+
+/* top */
+.top-pop-box {
+  height: 150rpx;
+}
+
+.top-pop {
+  width: 100%;
+  background: #fff;
+  position: fixed;
+  z-index: 9;
+  top: 0;
+  border-bottom: 1rpx solid #ddd;
+}
+
+.top-pop-box .top-pop .content {
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  justify-content: space-between; /* 水平排列并均匀分布 */
+  background: #fff;
+  font-size: 29rpx;
+  color: #333;
+  padding: 20rpx 30rpx;
+  overflow: hidden;
+}
+
+.top-pop-box .top-pop .info {
+  text-align: center; /* 居中对齐 */
+  flex-grow: 1; /* 占据剩余空间 */
+}
+
+.top-pop-box .top-pop .info .msg {
+  font-size: 40rpx;
+  color: #666;
+}
+
+.top-pop-box .top-pop .order {
+  flex-shrink: 0; /* 防止按钮被压缩 */
+}
+
+.top-pop-box .top-pop .info {
+  display: flex;
+  align-items: center; /* 垂直居中 */
+}
+
+.top-pop-box .top-pop .order {
+  display: flex;
+  align-items: center; /* 垂直居中 */
+  border-radius: 10%;
+  background-color: red;
+}
+
+.top-pop-box .top-pop .info {
+  justify-content: center; /* 水平居中 */
+}
+
+.top-pop-box .top-pop .btn {
+  font-size: 24rpx;
+  color: #fff;
+  padding: 10rpx;
+  border-radius: 5rpx;
+}
+
+.productimg {
+  max-width: 140rpx;
+  max-height: 140rpx;
+}
+
+/* input */
+
+.input-pop-box {
+  position: fixed;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 8;
+  bottom: 0;
+}
+
+.input-pop {
+  width: 100%;
+  height: auto;
+  max-height: 780rpx;
+  background: #fff;
+  position: fixed;
+  z-index: 9;
+  bottom: 0rpx;
+}
+
+.input-pop-box .input-pop .input {
+  display: flex;
+  background: #fff;
+  font-size: 29rpx;
+  color: #333;
+  height: auto;
+  padding: 20rpx 30rpx 20rpx 30rpx;
+  overflow: hidden;
+}
+
+.input-pop-box .input-pop .content {
+  border: 1rpx solid #eee;
+  border-radius: 20rpx;
+  padding: 10rpx;
+  background: #eee;
+  overflow: hidden;
+  height: 65rpx;
+  width: 550rpx;
+}
+
+.input-pop-box .input-pop input {
+  display: block;
+  height: 1.4rem;
+  text-overflow: clip;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: UICTFontTextStyleBody;
+  min-height: 1.4rem;
+  margin-bottom: 40rpx;
+}
+
+.input-pop-box .input-pop .send {
+  width: 120rpx;
+  height: 65rpx;
+  line-height: 60rpx;
+  text-align: center;
+  border-radius: 20rpx;
+  background: #ffde57;
+  font-size: 30rpx;
+  border: 3rpx solid #333;
+  margin-left: 20rpx;
+}
+
+
+/* 聊天内容 */
+
+.pub-comment {
+  background-color: #f3f3f3;
+  padding: 20rpx 40rpx;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  position: fixed;
+  bottom: 0;
+}
+
+.pub-left {
+  background-color: #fff;
+  color: #7f7f7f;
+  border-radius: 50rpx;
+  margin-right: 20rpx;
+}
+
+.pub-input {
+  padding: 10rpx 20rpx;
+  width: 500rpx;
+}
+
+.pub-button {
+  color: #7f7f7f;
+  background-color: #76c4f5;
+  border: solid 1rpx #7f7f7f;
+  border-radius: 50rpx;
+  padding: 10rpx 20rpx;
+}
+
+.pub-button-with-text {
+  color: #fff;
+  background-color: #0099ff;
+  border: solid 1rpx #7f7f7f;
+  border-radius: 50rpx;
+  padding: 10rpx 20rpx;
+}
+
+.chat_content {
+  margin-bottom: 120rpx;
+  width: 100%;
+  height: 100vh;
+  flex: 1;
+}
+
+.test {
+  height: 150rpx;
+  background-color: #fff;
+}
+
+.top {
+  display: flex;
+  margin: 20rpx 20rpx 0 20rpx;
+  align-items: center;
+}
+
+.top-right {
+  display: flex;
+  margin: 20rpx 20rpx 0rpx 20rpx;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.face {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 5rpx gray solid;
+}
+
+.face-right {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  right: 10rpx;
+  flex-shrink: 0;
+  border: 5rpx gray solid;
+}
+
+.bot {
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+  padding: 20rpx 20rpx;
+  background-color: rgb(229,229,229);
+  border-radius: 20rpx;
+}
+
+.bot-right {
+  margin-left: 20rpx;
+  margin-right: 20rpx;
+  padding: 20rpx 20rpx;
+  color: #fff;
+  background-color: rgb(229,229,229);
+  border-radius: 20rpx;
+}
+
+.nick {
+  margin-top: 20rpx;
+}
+
+text {
+  font-size: 30rpx;
+  word-wrap: break-word;
+  word-break: break-all;
+  white-space: pre-line;
+}
+
+.chatimg {
+  max-width: 250rpx;
+  max-height: 250rpx;
+}
+

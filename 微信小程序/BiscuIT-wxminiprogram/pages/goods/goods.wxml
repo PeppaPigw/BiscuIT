@@ -1,0 +1,85 @@
+<view class="container">
+  <!-- 图片 -->
+  <swiper class="goodsimgs" indicator-dots="true" autoplay="true" interval="3000" duration="1000">
+    <swiper-item wx:for="{{goods.pictures}}">
+      <image bindtap='preview' data-url="{{item}}" src="{{item}}" mode='aspectFill' background-size="cover"></image>
+    </swiper-item>
+  </swiper>
+
+  <!-- 时间地点 -->
+  <view class="location-time">
+    <view class="row">
+      <image class="icon" src="../../static/images/detail_last_edit.png" />
+      <text class="time">最后编辑: {{goods.updateTime}}</text>
+    </view>
+    <view class="row">
+      <image class="icon" src="../../static/images/detail_location.png" />
+      <text class="location">地点: {{goods.location}}</text>
+    </view>
+  </view>
+
+
+
+  <!-- 卖家信息 -->
+  <navigator url="/pages/user/user?userId={{goods.sellerId}}" class="seller-nav section-act">
+    <view class="seller-t">
+      <image class="seller-avatar" src="{{goods.sellerAvatar}}"></image>
+    </view>
+
+    <view class="seller-info">
+      <view class="name">{{goods.sellerName}}</view>
+      <view class="history">发布于：{{goods.createTime}}</view>
+    </view>
+
+    <image class="i" src="../../static/images/address_right.png" background-size="cover"></image>
+  </navigator>
+
+  <!-- 标签 -->
+  <view class="section-nav section-act">
+    <view class="t">
+      <view class="tagc">分类: {{goods.categoryName}}</view>
+      <view class="tagf">成色: {{goods.fineness}}</view>
+      <view class="tagb">品牌: {{goods.brand}}</view>
+      <view class="tagm">型号: {{goods.model}}</view>
+    </view>
+  </view>
+
+  <!-- 商品详情 -->
+  <view class="goods-info">
+    <view class="c">
+      <text class="name">{{goods.title}}</text>
+      <view class='flex'>
+        <text class="price">￥{{goods.price}}</text>
+        <view wx:if='{{goods.status}}' class='tag'>已出售</view>
+      </view>
+
+      <text class="desc">{{goods.detail}}</text>
+
+    </view>
+  </view>
+  
+
+
+
+  <!-- 删除弹框 -->
+  <view class="pop-box" hidden="{{!openDelete}}">
+    <view class="delete-pop ">
+      <view class="close" bindtap="closeDelete">
+        <image class="icon" src="/static/images/clear_input.png"></image>
+      </view>
+      <button class='delete-btn' bindtap="deleteGoods">确定删除</button>
+    </view>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="bottom-btn">
+    <view class="l" bindtap="addCannelCollect">
+      <image class="icon" src="{{ collectBackImage }}"></image>
+      收藏
+    </view>
+    <view class="r" wx:if='{{goods.status}}'>该商品已出售</view>
+    <view class="r" wx:elif="{{isSeller && !goods.status}}" bindtap="switchDeletetPop">删除该商品</view>
+    <view class="r" wx:else bindtap="want">想要</view>
+
+  </view>
+</view>

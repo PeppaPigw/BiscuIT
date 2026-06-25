@@ -1,0 +1,33 @@
+<!--index.wxml-->
+<view class="container">
+  <!-- 横幅 -->
+  <view class="banner">
+    <video src="../../static/video/BiscuIT.mp4" background-size="cover" autoplay loop></video>
+  </view>
+
+  <!-- 推荐商品 -->
+  <view class="a-section a-rec" wx:if="{{indexGoods.length > 0}}">
+    <view class="h">
+      <view class="txt">为你推荐</view>
+    </view>
+    <view class="b">
+      <view class="item" wx:for="{{indexGoods}}" wx:for-index="index" wx:for-item="item" wx:key="{{item.id}}">
+        <view class="item-container">
+          <view class="close-btn" bindtap="dislike" data-id="{{item.id}}">×</view>
+          <navigator url="../goods/goods?id={{item.id}}">
+            <image class="img" src="{{item.pictures[0]}}" background-size="cover"></image>
+            <view class="info">
+              <text class="title">{{item.title}}</text>
+              <text class="description">{{item.detail}}</text>
+              <view class="footer">
+                <image class="seller-avatar" src="{{item.sellerAvatar}}" />
+                <text class="seller-name">{{item.sellerName}}</text>
+                <text class="price">￥{{item.price}}</text>
+              </view>
+            </view>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

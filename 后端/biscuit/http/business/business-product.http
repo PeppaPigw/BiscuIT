@@ -1,0 +1,52 @@
+###
+POST http://localhost:8082/business/product/add
+Content-Type: application/json
+token: {{token}}
+
+{
+  "sellerId": 0,
+  "categoryName": "期末考试",
+  "title": "测试标题",
+  "detail": "测试详情",
+  "fineness": 0,
+  "brand": "测试品牌",
+  "model": "测试型号",
+  "price": "2333.3",
+  "location": 0,
+  "status": 0,
+  "createTime": "",
+  "updateTime": ""
+}
+
+###
+POST http://localhost:8082/business/product/modify
+Content-Type: application/json
+token: {{token}}
+
+{
+  "id": 1867534391014723584,
+  "sellerId": 0,
+  "categoryName": "期末考试",
+  "title": "测试标题",
+  "detail": "测试详情",
+  "fineness": 0,
+  "brand": "测试品牌",
+  "model": "测试型号",
+  "price": "2222222.2",
+  "location": 0,
+  "status": 0,
+  "createTime": "",
+  "updateTime": ""
+}
+
+###
+GET http://47.94.239.171:8080/business/product/recommend?pageNum=1&pageSize=10
+token: {{token}}
+
+###
+GET http://47.94.239.171:8080/business/product/detail/1869354918763171840
+token: {{token}}
+
+###
+GET http://47.94.239.171:8080/business/product/search?content=笔记本&productSearchSort=0&pageNum=1&pageSize=10
+token: {{token}}

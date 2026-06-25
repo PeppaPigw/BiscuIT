@@ -1,0 +1,36 @@
+<view class="container">
+
+  <view class="result-list" wx:if="{{chatList.length > 0}}">
+
+    <view class="chat" wx:for="{{chatList}}" wx:key="{{index}}">
+      <view class="item" bindtap='navForm' data-id="{{item.id}}" data-img="{{item.productPicture}}" data-chatterAvatar="{{item.chatterAvatar}}" data-sellerId="{{item.sellerId}}" data-chatterName="item.chatterName">
+        <view class='avatar-item'>
+          <image class="avatar" mode='aspectFill' src="{{item.chatterAvatar}}"></image>
+
+          <view class='badge' wx:if="{{item.unreadCount}}">
+            <text class=' num'>{{item.unreadCount}}</text>
+          </view>
+        </view>
+        <view class="info">
+          <view class="t">
+            <text class="name">{{item.chatterName}}</text>
+          </view>
+          <view class="time">{{item.lastMessageTime}}</view>
+          <view class="b">
+            <text class="chat-msg">{{item.lastMessage}}</text>
+          </view>
+        </view>
+        <image class="img" mode='aspectFill' src="{{item.productPicture}}"></image>
+      </view>
+    </view>
+
+  </view>
+  <view class="result-empty" wx:else>
+    <view class="c">
+      <image src="https://i.postimg.cc/v8KbQ4Sx/cry.png" />
+      <text>您还没有聊天记录</text>
+    </view>
+  </view>
+
+
+</view>

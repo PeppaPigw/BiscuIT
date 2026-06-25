@@ -1,0 +1,15 @@
+###
+POST http://localhost:8082/business/star/star/1867534391014723584
+token: {{token}}
+
+###
+GET http://localhost:8082/business/star/count-star
+token: {{token}}
+
+###
+DELETE http://localhost:8082/business/star/cancel-star/1867534391014723584
+token: {{token}}
+
+###
+GET http://localhost:8082/business/star/stars?pageNum=1&pageSize=10
+token: {{token}}

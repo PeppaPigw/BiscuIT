@@ -1,0 +1,15 @@
+<view class="container">
+  <view class="form-box">
+
+    <view class="userinfo">
+      <block>
+        <image class="userinfo-avatar" src="{{userInfo.userAvatar}}" mode="cover"></image>
+        <text class="userinfo-nickname">{{userInfo.userAccount}}</text>
+      </block>
+    </view>
+
+    <button wx:if="{{!hasUserInfo}}" class="btn" open-type="getUserInfo" bindgetuserinfo="startLogin">{{load?'请稍等..':'授权登录'}}</button>
+    <button wx:else disabled="true" class="btn">授权成功</button>
+
+  </view>
+</view>

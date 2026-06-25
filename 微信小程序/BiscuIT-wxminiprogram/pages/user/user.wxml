@@ -1,0 +1,47 @@
+<view class="container">
+   <!-- 头像、昵称、个人签名、粉丝数、等级 -->
+   <view class="profile">
+    <!-- 头像部分 -->
+    <image class="avatar" src="{{userInfo.userAvatar}}" mode="aspectFill" bindtap="preview" data-url="{{userInfo.userAvatar}}"/>
+    <view class="user-info">
+      <text class="nickname">{{userInfo.userName}}</text>
+      <text class="signature">{{userInfo.signature}}</text>
+    </view>
+  </view>
+  
+  <!-- 粉丝数和等级 -->
+  <view class="fans-level">
+    <text class="fans">粉丝数: <text class="fans-count">{{follows}}</text></text>
+    <text class="level">等级: <text class="level-number">{{userInfo.userLevel}}</text></text>
+  </view>
+
+  <!-- 简介部分 -->
+  <view class="profile-description">
+    <text class="profile-text">{{userInfo.userProfile}}</text>
+  </view>
+</view>
+
+<!-- 商品 -->
+<view class="a-section a-rec" wx:if="{{goods.length > 0}}">
+  <view class="h">
+    <view class="txt">上架商品</view>
+  </view>
+  <view class="b">
+    <view class="item" wx:for="{{goods}}" wx:for-index="index" wx:for-item="item" wx:key="{{item.id}}">
+      <view class="item-container">
+        <navigator url="../goods/goods?id={{item.id}}">
+          <image class="img" src="{{item.pictures[0]}}" background-size="cover"></image>
+          <view class="info">
+            <text class="title">{{item.title}}</text>
+            <text class="description">{{item.detail}}</text>
+            <view class="footer">
+              <image class="seller-avatar" src="{{item.sellerAvatar}}" />
+              <text class="seller-name">{{item.sellerName}}</text>
+              <text class="price">￥{{item.price}}</text>
+            </view>
+          </view>
+        </navigator>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,10 @@
+###
+POST http://localhost:8082/business/preference/modify
+Content-Type: application/json
+token: {{token}}
+
+{
+  "userId": 0,
+  "categoryName": "期末考试",
+  "modifyNumber": 1
+}

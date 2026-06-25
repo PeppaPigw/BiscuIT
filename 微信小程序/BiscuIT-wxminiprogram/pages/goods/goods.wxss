@@ -1,0 +1,270 @@
+.container {
+  padding-bottom: 100rpx;
+}
+
+/* 商品图片 */
+
+.goodsimgs {
+  width: 100%;
+  height: 500rpx;
+  position: relative;
+}
+
+.goodsimgs image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.goodsimgs .swiper-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 位置与时间 */
+.location-time {
+  width: 100%;
+  padding: 20rpx;
+  background-color: #f9f9f9;
+  border-radius: 10rpx;
+  margin-top: 10rpx;
+  display: block;
+}
+
+.location-time .row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10rpx; 
+}
+
+.location-time .icon {
+  width: 24rpx;
+  height: 24rpx;
+  margin-right: 10rpx;
+}
+
+.location-time .time {
+  font-size: 28rpx;
+  color: #555;
+}
+
+.location-time .location {
+  font-size: 28rpx;
+  color: #777;
+}
+
+
+/* 商品信息 */
+
+.goods-info {
+  width: 100%;
+  padding: 20rpx;
+  background-color: #fff;
+  box-shadow: 0 1rpx 3rpx rgba(0, 0, 0, 0.1);
+  margin-bottom: 20rpx;
+}
+
+.goods-info .c {
+  padding: 20rpx;
+}
+
+.goods-info .name {
+  font-size: 36rpx;
+  font-weight: bold;
+  text-align: center;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.goods-info .price {
+  font-size: 40rpx;
+  color: #f94b4b;
+  font-weight: bold;
+  text-align: center;
+  margin: 20rpx 0;
+}
+
+
+.goods-info .desc {
+  font-size: 26rpx;
+  color: #777;
+  line-height: 1.5;
+  text-align: left;
+  margin-top: 10rpx;
+}
+
+
+/* 卖家 */
+
+.seller-nav {
+  width: 100%;
+  height: 188rpx;
+  display: flex;
+  align-items: center;
+  padding: 10rpx;
+  background: #fff;
+  box-shadow: 0 1rpx 3rpx rgba(0, 0, 0, 0.1);
+  margin-bottom: 20rpx;
+}
+
+.seller-nav .seller-avatar {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  margin-right: 20rpx;
+}
+
+.seller-nav .seller-info {
+  flex: 1;
+}
+
+.seller-nav .name {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+}
+
+.seller-nav .history {
+  font-size: 26rpx;
+  color: #999;
+  margin-top: 5rpx;
+}
+
+.seller-nav .i {
+  width: 60rpx;
+  height: 60rpx;
+  margin-left: 20rpx;
+}
+/* 标签 */
+.section-nav .tagc, .tagf, .tagb, .tagm, .tagl {
+  font-size: 26rpx;
+  color: #555;
+  background-color: #f8f8f8;
+  padding: 10rpx 15rpx;
+  border-radius: 20rpx;
+  margin-right: 10rpx;
+  margin-bottom: 10rpx;
+  display: inline-block;
+}
+
+.section-nav .tagc {
+  background-color: #f0f8ff;
+}
+
+.section-nav .tagf {
+  background-color: #fafad2;
+}
+
+.section-nav .tagb {
+  background-color: #e0fff0;
+}
+
+.section-nav .tagm {
+  background-color: #f5f5f5;
+}
+
+
+/* 底部按钮 */
+
+.bottom-btn {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  z-index: 10;
+  width: 750rpx;
+  height: 100rpx;
+  display: flex;
+  background: #fff;
+}
+
+.bottom-btn .l {
+  float: left;
+  height: 100rpx;
+  width: 200rpx;
+  border: 1px solid #f4f4f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottom-btn .l .icon {
+  display: block;
+  height: 44rpx;
+  width: 44rpx;
+  margin-right: 10rpx;
+}
+
+.bottom-btn .r {
+  border: 1px solid #f94b4b;
+  background: #f94b4b;
+  float: left;
+  height: 100rpx;
+  line-height: 96rpx;
+  flex: 1;
+  text-align: center;
+  color: #fff;
+}
+
+/* 弹框 */
+
+.pop-box {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 8;
+  bottom: 0;
+}
+
+.pop {
+  width: 100%;
+  height: auto;
+  max-height: 780rpx;
+  padding: 15rpx;
+  background: #fff;
+  position: fixed;
+  z-index: 9;
+  bottom: 100rpx;
+}
+
+
+/* 删除弹框 */
+
+.delete-pop {
+  width: 100%;
+  height: auto;
+  max-height: 780rpx;
+  padding: 10rpx;
+  background: #fff;
+  position: fixed;
+  z-index: 9;
+  bottom: 50%;
+}
+
+.delete-pop .close {
+  position: absolute;
+  width: 48rpx;
+  height: 48rpx;
+  right: 31.25rpx;
+  overflow: hidden;
+}
+
+.delete-pop .close .icon {
+  width: 60rpx;
+  height: 60rpx;
+}
+
+.delete-pop .delete-btn {
+  width: 600rpx;
+  background: #f94b4b;
+  margin-top: 25px;
+  border: 1px solid #f94b4b;
+  height: 100rpx;
+  line-height: 96rpx;
+  text-align: center;
+  color: #fff;
+  font-size: 30rpx;
+  border-radius: 10rpx;
+  margin-bottom: 30rpx;
+}

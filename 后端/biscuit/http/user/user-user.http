@@ -1,0 +1,55 @@
+###
+POST http://localhost:8081/user/user/register
+Content-Type: application/json
+
+{
+  "userAccount": "123",
+  "userPassword": "123",
+  "userName": "123"
+}
+
+###
+POST http://47.94.239.171:8081/user/user/login
+Content-Type: application/json
+
+{
+  "userAccount": "123",
+  "userPassword": "123"
+}
+
+> {%
+ client.log(JSON.stringify(response.body));
+ client.log(JSON.stringify(response.body.data.token));
+ client.global.set("token", response.body.data.token);
+%}
+
+###
+POST http://localhost:8081/user/user/login-wx
+Content-Type: application/json
+
+{
+  "userAccount": "wx123456",
+  "userPassword": "123456"
+}
+
+> {%
+ client.log(JSON.stringify(response.body));
+ client.log(JSON.stringify(response.body.data.token));
+ client.global.set("token", response.body.data.token);
+%}
+
+###
+POST http://localhost:8081/user/user/modify
+Content-Type: application/json
+token: {{token}}
+
+{
+  "id": 0,
+  "userName": "测试员",
+  "userProfile": "这是简介",
+  "userSignature": "这是签名"
+}
+
+###
+GET http://localhost:8081/user/user/profile
+token: {{token}}

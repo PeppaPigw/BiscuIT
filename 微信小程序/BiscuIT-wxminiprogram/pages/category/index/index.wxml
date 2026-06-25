@@ -1,0 +1,50 @@
+<view class="container">
+  <view class="search" wx:if="{{!isPosting}}">
+    <navigator url="/pages/search/search" class="input">
+      <image class="icon" src="/static/images/search-icon.png"></image>
+      <text class="txt">商品搜索,搜索关键字</text>
+    </navigator>
+  </view>
+
+  <view class="categories-container">
+    <!-- 左侧一级分类 -->
+    <view class="first-level">
+      <block wx:for="{{categories}}" wx:key="index">
+        <view
+          bindtap="onSelectFirstLevel"
+          data-index="{{index}}"
+          class="first-level-item {{selectedFirstLevel === index ? 'active' : ''}}"
+        >
+          {{item.title}}
+        </view>
+      </block>
+    </view>
+
+    <!-- 中间二级分类（根据一级分类选择显示） -->
+    <view class="second-level" wx:if="{{selectedFirstLevel !== null}}">
+      <block wx:for="{{categories[selectedFirstLevel].sub_titles}}" wx:key="index">
+        <view
+          bindtap="onSelectSecondLevel"
+          data-index="{{index}}"
+          class="second-level-item {{selectedSecondLevel === index ? 'active' : ''}}"
+        >
+          {{item.sub_title}}
+        </view>
+      </block>
+    </view>
+
+    <!-- 右侧三级分类（根据二级分类和二级标题选择显示） -->
+    <view class="third-level" wx:if="{{selectedSecondLevel !== null}}">
+      <block wx:for="{{categories[selectedFirstLevel].sub_titles[selectedSecondLevel].items}}" wx:key="index">
+        <view 
+          class="third-level-item" 
+          bindtap="onSelectThirdLevel"
+          data-title="{{item.title}}"
+        >
+          <image src="/static/{{item.imagePath}}" class="item-image" />
+          <text class="item-name">{{item.title}}</text>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>

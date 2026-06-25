@@ -1,0 +1,53 @@
+<view class="container">
+  <!-- 头像、昵称、个人签名、粉丝数、等级 -->
+  <view class="profile">
+    <!-- 头像部分 -->
+    <image class="avatar" src="{{userInfo.userAvatar}}" mode="aspectFill" bindtap="changeAvatar" />
+    <view class="user-info">
+      <text class="nickname" bind:tap="editName">{{userInfo.userName}}</text>
+      <text class="signature" bindtap="editSignature">{{userInfo.signature}}</text>
+    </view>
+  </view>
+  
+  <!-- 粉丝数和等级 -->
+  <view class="fans-level">
+    <text class="fans">粉丝数: <text class="fans-count">{{follows}}</text></text>
+    <text class="level">等级: <text class="level-number">{{userInfo.userLevel}}</text></text>
+  </view>
+
+  <!-- 简介部分 -->
+  <view class="profile-description" bindtap="editProfile">
+    <text class="profile-text">{{userInfo.userProfile}}</text>
+  </view>
+
+  <!-- 我的选项卡 -->
+  <view class="options">
+    <navigator class="option" url="../subscribe/subscribe">
+      <view class="option-icon-container">
+        <image class="option-icon" src="/static/images/subscribe.png" />
+      </view>
+      <text class="option-text">我的关注</text>
+    </navigator>
+
+    <navigator class="option" url="../collect/collect">
+      <view class="option-icon-container">
+        <image class="option-icon" src="/static/images/collect.png" />
+      </view>
+      <text class="option-text">我的收藏</text>
+    </navigator>
+
+    <navigator class="option" url="../posted/posted">
+      <view class="option-icon-container">
+        <image class="option-icon" src="/static/images/mygoods.png" />
+      </view>
+      <text class="option-text">我的商品</text>
+    </navigator>
+
+    <navigator class="option" url="../about/about">
+      <view class="option-icon-container">
+        <image class="option-icon" src="/static/images/about.png" />
+      </view>
+      <text class="option-text">关于作者</text>
+    </navigator>
+  </view>
+</view>

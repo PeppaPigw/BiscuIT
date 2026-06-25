@@ -1,0 +1,13 @@
+<view class="container">
+  <view class="developer" wx:for="{{developers}}" wx:key="index">
+    <view class="card">
+      <image class="avatar" src="{{item.avatar}}" />
+      <view class="info">
+        <text class="name">{{item.name}}</text>
+        <text class="major">{{item.major}}</text>
+        <text class="email">{{item.email}}</text>
+      </view>
+    </view>
+  </view>
+</view>
+

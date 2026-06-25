@@ -1,0 +1,20 @@
+###
+POST http://localhost:8082/business/message/save
+Content-Type: application/json
+token: {{token}}
+
+{
+  "fromId": 0,
+  "toId": 1867523605114523648,
+  "productId": 1867534391014723584,
+  "conversationId": 1867550621931016192,
+  "content": "你好",
+  "type": 0,
+  "isRead": 0,
+  "createTime": "",
+  "updateTime": ""
+}
+
+###
+GET http://localhost:8082/business/message/query-list?conversationId=1867550621931016192&pageNum=1&pageSize=10
+token: {{token}}

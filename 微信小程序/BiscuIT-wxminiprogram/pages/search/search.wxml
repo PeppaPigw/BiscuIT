@@ -1,0 +1,49 @@
+<scroll-view class="container" style="height: 100%;">
+  <!-- 输入框 -->
+  <view class="search-header">
+    <view class="input-box">
+      <image class="icon" src="/static/images/search-icon.png"></image>
+      <input name="input" class="keywrod" focus="true" value="{{keyword}}" confirm-type="search" bindinput="inputChange" bindconfirm="onKeywordConfirm" confirm-type="search" placeholder="{{defaultKeyword}}" />
+      <image class="del" wx:if="{{keyword}}" bindtap="clearKeyword" src="/static/images/delete.png"></image>
+    </view>
+    <view class="right" bindtap="closeSearch">取消</view>
+  </view>
+
+  <!-- 排序 -->
+  <view class="sort-container">
+    <block wx:for="{{['默认', '价格升', '价格降', '成色升', '成色降']}}" wx:key="index">
+      <view
+        class="sort-item {{productSearchSort === index ? 'active' : ''}}"
+        bindtap="onSelectSort"
+        data-index="{{index}}"
+      >
+        {{item}}
+      </view>
+    </block>
+  </view>
+
+  <!-- 搜索结果 -->
+  <view class="a-section a-rec" wx:if="{{searchStatus}}">
+    <view class="h">
+      <view class="txt">搜索结果</view>
+    </view>
+    <view class="b">
+      <view class="item" wx:for="{{goodsList}}" wx:for-index="index" wx:for-item="item" wx:key="{{item.id}}">
+        <view class="item-container">
+          <navigator url="../goods/goods?id={{item.id}}">
+            <image class="img" src="{{item.pictures[0]}}" background-size="cover"></image>
+            <view class="info">
+              <text class="title">{{item.title}}</text>
+              <text class="description">{{item.detail}}</text>
+              <view class="footer">
+                <image class="seller-avatar" src="{{item.sellerAvatar}}" />
+                <text class="seller-name">{{item.sellerName}}</text>
+                <text class="price">￥{{item.price}}</text>
+              </view>
+            </view>
+          </navigator>
+        </view>
+      </view>
+    </view>
+  </view>
+</scroll-view>

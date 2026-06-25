@@ -1,0 +1,24 @@
+<view class="container">
+  <view class="user-list">
+    <block wx:for="{{users}}" wx:key="id">
+      <navigator class="user-item" url="/pages/user/user?id={{item.id}}">
+        <!-- 用户头像 -->
+        <image class="user-avatar" src="{{item.userAvatar}}" />
+        
+        <!-- 用户信息 -->
+        <view class="user-info">
+          <view class="user-name-level">
+            <text class="user-name">{{item.userName}}</text>
+            <text class="user-level">lv.{{item.userLevel}}</text>
+          </view>
+          <text class="user-signature">{{item.userSignature}}</text>
+        </view>
+        
+        <!-- 关注/取消关注按钮 -->
+        <button class="follow-btn" data-id="{{item.id}}" bindtap="toggleFollow">
+          {{item.isFollowed ? '已关注' : '+ 关注'}}
+        </button>
+      </navigator>
+    </block>
+  </view>
+</view>

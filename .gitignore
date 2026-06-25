@@ -1,0 +1,77 @@
+# =====================
+# Java / Maven (后端)
+# =====================
+target/
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# =====================
+# Flutter / Dart (移动端)
+# =====================
+移动端/biscuit/.dart_tool/
+移动端/biscuit/.flutter-plugins
+移动端/biscuit/.flutter-plugins-dependencies
+移动端/biscuit/.packages
+移动端/biscuit/.pub-cache/
+移动端/biscuit/.pub/
+移动端/biscuit/build/
+移动端/biscuit/*.iml
+移动端/biscuit/pubspec.lock
+
+# =====================
+# Vue.js / Node (网页端)
+# =====================
+网页端/biscuit/node_modules/
+网页端/biscuit/vue-demo/node_modules/
+网页端/biscuit/vue-demo/dist/
+网页端/biscuit/vue-demo/build/
+网页端/biscuit/*.log
+网页端/biscuit/vue-demo/*.log
+网页端/biscuit/vue-demo/package-lock.json
+
+# =====================
+# 微信小程序
+# =====================
+微信小程序/BiscuIT-wxminiprogram/node_modules/
+微信小程序/BiscuIT-wxminiprogram/project.private.config.json
+微信小程序/BiscuIT-wxminiprogram/*.log
+
+# =====================
+# IDE
+# =====================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =====================
+# Env / Secrets
+# =====================
+*.local
+.env
+.env.local
+.env.*.local
+*.secret
+application-local.yml
+application-local.yaml

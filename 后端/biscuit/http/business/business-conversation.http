@@ -1,0 +1,17 @@
+###
+POST http://localhost:8082/business/conversation/save
+Content-Type: application/json
+token: {{token}}
+
+{
+  "sellerId": 1867523605114523648,
+  "buyerId": 0,
+  "productId": 1867534391014723584,
+  "productPicture": "https://bikini-bottom.oss-cn-beijing.aliyuncs.com/product_image_f3399bc5bc9246f6ae37.png",
+  "createTime": "",
+  "updateTime": ""
+}
+
+###
+GET http://localhost:8082/business/conversation/query-list?pageNum=1&pageSize=10
+token: {{token}}

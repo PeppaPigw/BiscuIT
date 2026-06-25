@@ -1,0 +1,59 @@
+<view class="container">
+
+<view class="top-pop-box">
+  <view class="top-pop">
+    <view class="content">
+      <image class="productimg" mode='aspectFill' bindtap='toGoods' data-id='{{productId}}' src='{{productPicture}}'></image>
+      <view class='info'>
+        <view class='msg'>{{chatterName}}</view>
+      </view>
+      <view class='order' wx:if="{{!isSeller}}">
+        <view class='btn' bindtap='buy'>下订单</view>
+      </view>
+    </view>
+  </view>
+</view>
+
+
+
+<scroll-view scroll-y="true" scroll-into-view="{{scrollLast}}" scroll-with-animation="true" class='chat_content'>
+  <view wx:for="{{historyList}}">
+
+    <block wx:if="{{item.fromId !== myid}}">
+      <view class="top">
+        <image class = "face" src="{{chatterAvatar}}"></image>
+        <view class="bot">
+          <text wx:if="{{item.type === 0}}">{{item.content}}</text>
+          <image class="chatimg" src="{{item.content}}" wx:if="{{item.type === 1}}"/>
+          <text style="color: red;" wx:if="{{item.type === 2}}" bind:tap="confirmOrder">确认订单</text>
+        </view>
+      </view>
+    </block>
+
+    <block wx:if="{{item.fromId === myid}}">
+      <view class="top-right">
+        <view class="bot-right">
+          <text wx:if="{{item.type === 0}}">{{item.content}}</text>
+          <image class="chatimg" src="{{item.content}}" wx:if="{{item.type === 1}}"/>
+          <text style="color: red;" wx:if="{{item.type === 2}}" bind:tap="confirmOrder">确认订单</text>
+        </view>
+        <image class = "face-right" src="{{myAvatar}}"></image>
+      </view>
+    </block>
+  </view>
+  <view id="toView" class="test"></view>
+</scroll-view>
+
+
+<view class="input-pop-box">
+  <view class="input-pop">
+    <view class="input">
+      <view class="content">
+        <input class='' confirm-hold="true" placeholder="{{isConfirmed ? '已确认订单' : ''}}" maxlength='800' confirm-type="done" bindconfirm='done' value='{{typing}}' bindinput="inputChange" bindconfirm='sendMsg' />
+      </view>
+      <view class='send' bindtap='sendMsg'>发送</view>
+    </view>
+  </view>
+</view>
+
+</view>

@@ -1,0 +1,70 @@
+{
+  "pages": [
+    "pages/auth/auth",
+    "pages/index/index",
+    "pages/search/search",
+    "pages/goods/goods",
+    "pages/category/index/index",
+    "pages/post/post/post",
+    "pages/ucenter/collect/collect",
+    "pages/ucenter/index/index",
+    "pages/ucenter/posted/posted",
+    "pages/ucenter/subscribe/subscribe",
+    "pages/ucenter/about/about",
+    "pages/user/user",
+    "pages/chat/chatIndex/chatIndex",
+    "pages/chat/chatForm/chatForm",
+    "pages/post/redirect/redirect",
+    "pages/category/redirect/redirect"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "BIscuiT",
+    "navigationBarTextStyle": "black",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "backgroundColor": "#fafafa",
+    "borderStyle": "white",
+    "selectedColor": "#333",
+    "color": "#333",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/images/ic_menu_home_nor.png",
+        "selectedIconPath": "static/images/ic_menu_home_pressed.png",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/category/redirect/redirect",
+        "iconPath": "static/images/ic_menu_cate_nor.png",
+        "selectedIconPath": "static/images/ic_menu_cate_pressed.png",
+        "text": "分类"
+      },
+      {
+        "pagePath": "pages/post/redirect/redirect",
+        "iconPath": "static/images/ic_menu_add_nor.png",
+        "selectedIconPath": "static/images/ic_menu_add_nor.png",
+        "text": "发布"
+      },
+      {
+        "pagePath": "pages/chat/chatIndex/chatIndex",
+        "iconPath": "static/images/ic_menu_chat_nor.png",
+        "selectedIconPath": "static/images/ic_menu_chat_pressed.png",
+        "text": "消息"
+      },
+      {
+        "pagePath": "pages/ucenter/index/index",
+        "iconPath": "static/images/ic_menu_me_nor.png",
+        "selectedIconPath": "static/images/ic_menu_me_pressed.png",
+        "text": "我的"
+      }
+    ]
+  },
+  "networkTimeout": {
+    "request": 10000,
+    "downloadFile": 10000
+  },
+  "debug": true
+}
